@@ -3,7 +3,8 @@
 setlocal EnableExtensions
 
 :: Set light green background
-color A0
+color 0B
+mode con: cols=78 lines=32
 
 :: Check for administrator privileges
 net session >nul 2>&1
